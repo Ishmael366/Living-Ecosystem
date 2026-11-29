@@ -1,0 +1,787 @@
+[
+  {
+    "path": ".vscode/extensions.json",
+    "bytes": 75,
+    "sha256": "99ad80dd86d99326e354f18a4a7f77a38434d39dad9c3503b3a9594e08bb01db"
+  },
+  {
+    "path": ".vscode/launch.json",
+    "bytes": 178,
+    "sha256": "314af30527d85081412909337f20badb462068cfd21ce03a89e406df22e38afa"
+  },
+  {
+    "path": ".vscode/settings.json",
+    "bytes": 1419,
+    "sha256": "0079e1c445501e2dde6542dd5486b6317abc3a39306fccdf80aee61275122c63"
+  },
+  {
+    "path": "Assembly-CSharp-Editor.csproj",
+    "bytes": 85182,
+    "sha256": "b6a9270be76e98145f6ad84fc8133bb8a2e9c5bc0374556ea8e167b621b2f06d"
+  },
+  {
+    "path": "Assembly-CSharp.csproj",
+    "bytes": 81501,
+    "sha256": "345fa2a4610aa8dfce68ad769c773228040583d38dadaf8baa0caa8c12b9ad77"
+  },
+  {
+    "path": "Assets/Editor/PortfolioRuntimeAudit.cs",
+    "bytes": 794,
+    "sha256": "d2d4ac0020d3d4be16081afe1f9650d5efef8ab24fdc91d910acb3d83b6ce2a4"
+  },
+  {
+    "path": "Assets/Editor/PortfolioRuntimeAudit.cs.meta",
+    "bytes": 243,
+    "sha256": "ebbac36b3d0bbf764476e2a1717669fd7a6b88c926f71fc16eb8b6a2885a935d"
+  },
+  {
+    "path": "Assets/Editor/PortfolioWebGLBuild.cs",
+    "bytes": 1261,
+    "sha256": "c3bb4e2784dbe142633a29dba1cc5c2b54b8f8b6142ae83d6fd1f4da5de8d171"
+  },
+  {
+    "path": "Assets/Editor/PortfolioWebGLBuild.cs.meta",
+    "bytes": 243,
+    "sha256": "5f85ffb13c6eafe40f9658838ecfe6e8b49fa333e17ebddd0f09b4c47f0726e0"
+  },
+  {
+    "path": "Assets/Editor.meta",
+    "bytes": 172,
+    "sha256": "02311336b082ea608b47a8567c63b435948fe8d84ec1f01d71307be04e8ddd7f"
+  },
+  {
+    "path": "Assets/PortfolioSimulationView.cs",
+    "bytes": 1593,
+    "sha256": "3e4a2b0f2092e2843b3131a61e9119ea302d636350b01116bbdcb7aaf037415c"
+  },
+  {
+    "path": "Assets/PortfolioSimulationView.cs.meta",
+    "bytes": 243,
+    "sha256": "79092f15ace16d2aea51aebc21f96624eda655fdbc14b8021a100882eef57d00"
+  },
+  {
+    "path": "Assets/Prefabs/Bunny (tex).prefab",
+    "bytes": 5239,
+    "sha256": "bcda875a93f5def9b321367cf64a2091e9a7d46b7becd1f02f8d382f7321b762"
+  },
+  {
+    "path": "Assets/Prefabs/Bunny (tex).prefab.meta",
+    "bytes": 154,
+    "sha256": "1a5a90bac7b97a0ca0d00aa05dd91dd1e4ee61f3451c080faa5b829100f21796"
+  },
+  {
+    "path": "Assets/Prefabs/Bunny.prefab",
+    "bytes": 5876,
+    "sha256": "3b7514746c91f8fe45a8f403b77c54e48de7b791669dc441795cef6fe793ff4c"
+  },
+  {
+    "path": "Assets/Prefabs/Bunny.prefab.meta",
+    "bytes": 154,
+    "sha256": "660f0334ca41a766864de3b1fdb306cb22d617425889351bc2d5fa5c72c4e116"
+  },
+  {
+    "path": "Assets/Prefabs/Fox.prefab",
+    "bytes": 3934,
+    "sha256": "470d42065af6496936248c97d8d90c1883e67d1bccb682a1aa26a01b66af2688"
+  },
+  {
+    "path": "Assets/Prefabs/Fox.prefab.meta",
+    "bytes": 154,
+    "sha256": "a5ad741754d71da14effd8f412c2f8fed10641f8276742c12d70267978a384f4"
+  },
+  {
+    "path": "Assets/Prefabs/Materials/Bunny.mat",
+    "bytes": 2059,
+    "sha256": "228a655188d6a3cff822c1f3e287a6aa5f68295a31f3ad6a6787d9ba8d0fdf57"
+  },
+  {
+    "path": "Assets/Prefabs/Materials/Bunny.mat.meta",
+    "bytes": 188,
+    "sha256": "a305af6722f25ff1838e3cfdbe782d2b6235c2f805acc276bdf6e78f328d30cb"
+  },
+  {
+    "path": "Assets/Prefabs/Materials/Terrain.mat",
+    "bytes": 2034,
+    "sha256": "c02da5fa8a49101dbfdbf977b097b4820946f926f0f270ceab2696b025b92f54"
+  },
+  {
+    "path": "Assets/Prefabs/Materials/Terrain.mat.meta",
+    "bytes": 188,
+    "sha256": "03fbc8c0371848a014017860c666d811c8be42edf1f1a2818c7c32e778ac4efc"
+  },
+  {
+    "path": "Assets/Prefabs/Materials.meta",
+    "bytes": 172,
+    "sha256": "a5f7874f233c86f3f19b69a86977830e6ad78cd35b733eb8d91b371850c2b56f"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/Black.mat",
+    "bytes": 2032,
+    "sha256": "8ddf18354fabfe4faa648379bd549e137315ce46f48dbcfc8c21e3d4a9a7a155"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/Black.mat.meta",
+    "bytes": 182,
+    "sha256": "7c583a56cd68486cd984321eaadea30a145ac1c1ccdbf2a82d4a1fea836acf32"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/Bunny 1.fbx",
+    "bytes": 20156,
+    "sha256": "3c02884a8acbef197b42ecfbbe6273969d702588996ea37d54d1c9d7f2fdbfd5"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/Bunny 1.fbx.meta",
+    "bytes": 2324,
+    "sha256": "9ae5c550017cdf4da9322ced1ae7277c9bfcf1dd430599d48de4e33bdc7b11b1"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/Bunny 1.mat",
+    "bytes": 2089,
+    "sha256": "24d095bfbee4f5fb08aea067daeccfcaf6f2630cd7e57fcab79ee6b7a57b06d9"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/Bunny 1.mat.meta",
+    "bytes": 182,
+    "sha256": "9ede3955dd8ac19d82f003237c36aa3092d60d9f246e564332be900a79d32264"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/Bunny.fbx",
+    "bytes": 20140,
+    "sha256": "802313b05dd288cd74779d8d6ddaafd7b7029aa6ad0ebbf0dd6c852cd7cbd456"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/Bunny.fbx.meta",
+    "bytes": 2324,
+    "sha256": "65ae4f64da3ee8a1b6517c7a9c6f0a16f6b6e95aa84851c61ccc2181b9cb64d5"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/Bunny.mat",
+    "bytes": 2058,
+    "sha256": "4cf0748e11ee378de0a199756d89d3c87cb203eb3bb8553b38c01c8d5fb5c0e1"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/Bunny.mat.meta",
+    "bytes": 182,
+    "sha256": "8fda3d9609adfc877c020a4e75a813e4783ebc5678ba8aa03238afcb3229fdc4"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/Eyes.mat",
+    "bytes": 2061,
+    "sha256": "5b1b48bec6e3e68dd13395589c60e463fb1049d6b5edfb9827153a075004d6b8"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/Eyes.mat.meta",
+    "bytes": 182,
+    "sha256": "69f2e3702a1356b73f1d714a5e1f17915bc5761466eb33a01f4d6924dfe7b244"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/Tail.mat",
+    "bytes": 2063,
+    "sha256": "67216842b825645038e83fbae061771352081172ed81f2d7ae2f42c895f9ac1a"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/Tail.mat.meta",
+    "bytes": 182,
+    "sha256": "c3a4f04336b24972323d1c119c269f8da6f4de31f007a52dc19983a5411f0ca0"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/Teeth.mat",
+    "bytes": 2032,
+    "sha256": "0c5c5d8596c0162f7a86b8cf7dd274052917ebb5602fd223cd029fec8d17ca76"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/Teeth.mat.meta",
+    "bytes": 182,
+    "sha256": "6d7481738b7b2c7cf1f8f160cf8394b7c0e06dc71cc0352178de37494411a4a5"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/White.mat",
+    "bytes": 2032,
+    "sha256": "7823b52b707f48c2d5d70f69f44f68bae56a6f1bdc04d1eb0b13a6e1c13c598b"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny/White.mat.meta",
+    "bytes": 182,
+    "sha256": "7109d6a45cd3f849454bb4d921ceb3e7d503b815a75432f812807774e46bf34c"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Bunny.meta",
+    "bytes": 172,
+    "sha256": "4a99a369e54d2a550485a84c0738502a8375151be6be5138b5fc9601ebd18883"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Fox/Fox.fbx",
+    "bytes": 31820,
+    "sha256": "2ee9032cf530a90c4558f307bf32ca543ff1fb150d2f11d270bc1c56e0738dce"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Fox/Fox.fbx.meta",
+    "bytes": 3039,
+    "sha256": "3949d146dedb415dcbe8357afd8bb735678238d31eb426f723f2e6061a2d4b54"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Fox/Materials/Black.mat",
+    "bytes": 2027,
+    "sha256": "64d2c4a259acf290e5977a4fcb878a823156608474f4a84c9cc859354f927bb3"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Fox/Materials/Black.mat.meta",
+    "bytes": 188,
+    "sha256": "c263f8436a465601daf5a914a519ff709845aca7561d134de1572da526d9dc49"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Fox/Materials/Coat.mat",
+    "bytes": 2053,
+    "sha256": "e52d837bf53c954b13dbced2aa30d29b3732e27465bd001844015f47a31c7c5a"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Fox/Materials/Coat.mat.meta",
+    "bytes": 188,
+    "sha256": "a9015862ec47f79bd7351a859e022335e03376edb73c3a3e2e6fb258c02c3363"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Fox/Materials/Nose.mat",
+    "bytes": 2065,
+    "sha256": "23eb07723379441742c0afab3fdd907998b56bc95ba00abb61db613a653da68a"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Fox/Materials/Nose.mat.meta",
+    "bytes": 188,
+    "sha256": "bf99b885e1612ad380dec7b784bc35f3e4e41ca218ebafb499b9f05c7bb38ae8"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Fox/Materials/White.mat",
+    "bytes": 2067,
+    "sha256": "99dec9bd0961b929b305c18914364eeeebc6b3c0f4b34a931a9ec1a3166f26fb"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Fox/Materials/White.mat.meta",
+    "bytes": 188,
+    "sha256": "17d9474f438aa7438dcd360e03004a70f90571ae81f08ebb43f861a5068adf0c"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Fox/Materials.meta",
+    "bytes": 172,
+    "sha256": "bc2f1a4b751f2b6705c6e1446ab49751e96c91642b0fbcd6da8cc9329f9b3b60"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Fox.meta",
+    "bytes": 172,
+    "sha256": "decbe3f23fcd87aed3dfb4843245ad75349031272643f4ec9019ea2de8f43d69"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Plant/Bush 1.mat",
+    "bytes": 2053,
+    "sha256": "f7f3cd7f82a6a8c500fc2c4eed79883a104b86abdc8713449a5057d313e2f268"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Plant/Bush 1.mat.meta",
+    "bytes": 182,
+    "sha256": "0a47bd0bc721e32edf3416bd16f7873ad855988274c278ec68837cc1eab69ec2"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Plant/Fern2.fbx",
+    "bytes": 99020,
+    "sha256": "1146f3e75559543cb8c039722debf6350204254ed7d6356ec90d19f4d31498e8"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Plant/Fern2.fbx.meta",
+    "bytes": 2500,
+    "sha256": "1c3ddf4689c5a397ebc665adc51a2ea0999d262a36e6428d94ee5b69e3109b1e"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Plant.meta",
+    "bytes": 172,
+    "sha256": "f6b287c0e3fec6f0095c19938b61d83eb3d4d9c2a2960a5c0a0e2d610a2f2038"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Trees/Tree.fbx",
+    "bytes": 17916,
+    "sha256": "a54ab92dbb92b16d2601fd1dce716e82c2da84cb03ca0a1ae6497431c2535fe8"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Trees/Tree.fbx.meta",
+    "bytes": 2328,
+    "sha256": "501a1de1a8c05376e312b79a548ca19de51520a760d47fed3589fbd514f60484"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Trees/Tree.mat",
+    "bytes": 2086,
+    "sha256": "a06853d919de54aed261092ce631de5a15984b414f7cece7b2ebf34843d20fbb"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Trees/Tree.mat.meta",
+    "bytes": 182,
+    "sha256": "2237a05a22c96de1c3a54441e36f97e203e07adc8f36ae80941aa617d04b3292"
+  },
+  {
+    "path": "Assets/Prefabs/Models/Trees.meta",
+    "bytes": 172,
+    "sha256": "7583506437727bab401681400071329fce4da8d66ffd75415e170020bb38c7dd"
+  },
+  {
+    "path": "Assets/Prefabs/Models/_Textures/palette.psd",
+    "bytes": 21399,
+    "sha256": "59f88c3150ed54e839b7dd8207b3b01e8f330ba2bbd908c2803e2d767740fc33"
+  },
+  {
+    "path": "Assets/Prefabs/Models/_Textures/palette.psd.meta",
+    "bytes": 2544,
+    "sha256": "8c76a1413dac51b92dde47c30014758196515dedddae1ae5fb869eab39386e98"
+  },
+  {
+    "path": "Assets/Prefabs/Models/_Textures.meta",
+    "bytes": 172,
+    "sha256": "26070138553ea4648191533b5ff4f58bf82506f87188f21b0b24e1d7ce6aa695"
+  },
+  {
+    "path": "Assets/Prefabs/Models.meta",
+    "bytes": 172,
+    "sha256": "bb771ef937a4468dd2793ae5a99fd08b37f07a2d6827770fa8968a9075388ac6"
+  },
+  {
+    "path": "Assets/Prefabs/Plant.prefab",
+    "bytes": 3655,
+    "sha256": "e52fe3d29f53f04692a6369c926ad41bac593ef08ea42e7bf46d964b352a8788"
+  },
+  {
+    "path": "Assets/Prefabs/Plant.prefab.meta",
+    "bytes": 154,
+    "sha256": "41581023803943887091b4d3135f393e587ccac19ac9627bc518b44e67ab58dc"
+  },
+  {
+    "path": "Assets/Prefabs/Tree.prefab",
+    "bytes": 2294,
+    "sha256": "3b2225a5ecad477679fc4578616e9248268a22edb06218de8772a8876cb02b89"
+  },
+  {
+    "path": "Assets/Prefabs/Tree.prefab.meta",
+    "bytes": 154,
+    "sha256": "265b716e46d6630d0c8e4ec536daab9d527f54a4dfa9800fdbf4f39b17dc789b"
+  },
+  {
+    "path": "Assets/Prefabs.meta",
+    "bytes": 172,
+    "sha256": "2410411e2aa9118deb2cb23fb03e7df64a73695a2d05510a390818d1a4102576"
+  },
+  {
+    "path": "Assets/Resources/BillingMode.json",
+    "bytes": 29,
+    "sha256": "7b15cfeef90aebae19207b130175fbc1726b66f7d42d105abc0426cee002ba92"
+  },
+  {
+    "path": "Assets/Resources/BillingMode.json.meta",
+    "bytes": 158,
+    "sha256": "597382142f155c040779518d87d9e91dd17f04f6bbfa7e7f450c9f4a489b3075"
+  },
+  {
+    "path": "Assets/Resources.meta",
+    "bytes": 172,
+    "sha256": "7e9308608fbe5dc84e560f93ee2a80d031dccb644d5d4effda9df3832dd38319"
+  },
+  {
+    "path": "Assets/Scenes/Terrain.unity",
+    "bytes": 36104616,
+    "sha256": "4455b724263939eb46845dd5a23f188a58b9eb2133bc2e0b77e8229e18f46b0d"
+  },
+  {
+    "path": "Assets/Scenes/Terrain.unity.meta",
+    "bytes": 155,
+    "sha256": "aceab14f038dbd3a1778159772cd9e89d7d8188f9158f06c204a8912438d8c96"
+  },
+  {
+    "path": "Assets/Scenes.meta",
+    "bytes": 172,
+    "sha256": "70224586f11caf915c5c1e6541c9d5fc450736527b00d5c0d9a93220fc4a742e"
+  },
+  {
+    "path": "Assets/Scripts/Behaviour/Animal.cs",
+    "bytes": 8446,
+    "sha256": "e40f4a04270586185fb1dd5ab08349b6926f55ca152adaf871155f5bc31b266d"
+  },
+  {
+    "path": "Assets/Scripts/Behaviour/Animal.cs.meta",
+    "bytes": 243,
+    "sha256": "3ef278726f06aa81b7cd5da1704b78d4c4c179f2b641e3afe81ae3a16170e3d4"
+  },
+  {
+    "path": "Assets/Scripts/Behaviour/LivingEntity.cs",
+    "bytes": 1067,
+    "sha256": "8fd271c45ab823dd074aed4a0318d0650b2a7ee1d59989e52310cdab28a9f803"
+  },
+  {
+    "path": "Assets/Scripts/Behaviour/LivingEntity.cs.meta",
+    "bytes": 243,
+    "sha256": "876dead47b49b6fcb00b85894a7c69edbc35965804089ae76b2f687d9b1e96af"
+  },
+  {
+    "path": "Assets/Scripts/Behaviour/Plant.cs",
+    "bytes": 649,
+    "sha256": "eab6e5d20e32f01b4b4ab4658673a1888d7af5004125c004373ce5ea23f61363"
+  },
+  {
+    "path": "Assets/Scripts/Behaviour/Plant.cs.meta",
+    "bytes": 243,
+    "sha256": "c354e31c620c15d02033c5390d83bb14e9b208aeac0c175a770a7855780fe042"
+  },
+  {
+    "path": "Assets/Scripts/Behaviour/Rabbit.cs",
+    "bytes": 177,
+    "sha256": "2830f6c9c438a19fab17cdb12bc2891ef5fb1fcff499fd8b5d5104b52a7f260c"
+  },
+  {
+    "path": "Assets/Scripts/Behaviour/Rabbit.cs.meta",
+    "bytes": 243,
+    "sha256": "031853d133444cad1cc418bcc2214d95c74bc6cf63235502c88c1331ea31f661"
+  },
+  {
+    "path": "Assets/Scripts/Behaviour.meta",
+    "bytes": 172,
+    "sha256": "59583cc457a4cf1a5bf3f8367b4aae8fd2d0cb99c3c9ff40b2d17b5d6854c076"
+  },
+  {
+    "path": "Assets/Scripts/Datatypes/CauseOfDeath.cs",
+    "bytes": 74,
+    "sha256": "178d6109e1c609adc2384329d6922e5d0306c07a05e418c1b5d775c53048ad12"
+  },
+  {
+    "path": "Assets/Scripts/Datatypes/CauseOfDeath.cs.meta",
+    "bytes": 243,
+    "sha256": "5fec769995f71763c49a9e823a27fb1dfa4f72f84f3529e37c6cb53abfb2792d"
+  },
+  {
+    "path": "Assets/Scripts/Datatypes/Coord.cs",
+    "bytes": 2117,
+    "sha256": "fa73bfb4925e5155108ec6ceb14efce0eedad9c019e9c6f7468e5e255f24c3b2"
+  },
+  {
+    "path": "Assets/Scripts/Datatypes/Coord.cs.meta",
+    "bytes": 243,
+    "sha256": "f5c7c28868ec521b74c7cca443fbe09e688f4e2cdeeeba88b6ae76981b197dcf"
+  },
+  {
+    "path": "Assets/Scripts/Datatypes/CreatureAction.cs",
+    "bytes": 153,
+    "sha256": "c13bbaa3732eb153c039fecb63f0434f35216c11b2b74ba90daa6bf02b9187e0"
+  },
+  {
+    "path": "Assets/Scripts/Datatypes/CreatureAction.cs.meta",
+    "bytes": 243,
+    "sha256": "bc0ee699e1fd6ef4faf8967f579da6bcfd335ab58031e0b092b7c20ac3b77b35"
+  },
+  {
+    "path": "Assets/Scripts/Datatypes/EnumFlagsAttribute.cs",
+    "bytes": 77,
+    "sha256": "c08aa4febdf5792c7ecbb3b6d4958e2689d452ebc64920001fd92bda7676abea"
+  },
+  {
+    "path": "Assets/Scripts/Datatypes/EnumFlagsAttribute.cs.meta",
+    "bytes": 243,
+    "sha256": "f7889c904de473f2fdbfe1f04baa206daae62577e028fbdaff571fbea8a7c597"
+  },
+  {
+    "path": "Assets/Scripts/Datatypes/Genes.cs",
+    "bytes": 1164,
+    "sha256": "6a912c964e1455284ddf7fb9898a21b222c0f35e7f8e7c8799366c028691850b"
+  },
+  {
+    "path": "Assets/Scripts/Datatypes/Genes.cs.meta",
+    "bytes": 243,
+    "sha256": "94a3d28e9ed58f219caad72b65b89a8657f3895a721c2c0c468d32e9009c50d0"
+  },
+  {
+    "path": "Assets/Scripts/Datatypes/Species.cs",
+    "bytes": 116,
+    "sha256": "0dc0e226a62d4b4bf85b57f0407fd1e55e873a9e81bcebe7462bccf41f506396"
+  },
+  {
+    "path": "Assets/Scripts/Datatypes/Species.cs.meta",
+    "bytes": 243,
+    "sha256": "5530614052ec4d0f8d5da2c5b36e9aab2ede8f9144711c3994b3849ccda6bbf1"
+  },
+  {
+    "path": "Assets/Scripts/Datatypes/Surroundings.cs",
+    "bytes": 110,
+    "sha256": "dcfc84a94b9a1563667f695c242741f7ee808d48dc46d80a07b1451e7c413228"
+  },
+  {
+    "path": "Assets/Scripts/Datatypes/Surroundings.cs.meta",
+    "bytes": 243,
+    "sha256": "f420fe54e6179c6cd8e2bd32a040855353b4dfbadea2c93d3723d2ae8a509936"
+  },
+  {
+    "path": "Assets/Scripts/Datatypes.meta",
+    "bytes": 172,
+    "sha256": "0fcf7f9031cfa495e309783091a89026ab3e48a87341e04e32c6a321e420d57e"
+  },
+  {
+    "path": "Assets/Scripts/Editor/EnumFlagsAttributeDrawer.cs",
+    "bytes": 5197,
+    "sha256": "45f2198bd5607826765d7110e393a48cd602f906b7cd7243ec6e11db2d0f5f6c"
+  },
+  {
+    "path": "Assets/Scripts/Editor/EnumFlagsAttributeDrawer.cs.meta",
+    "bytes": 243,
+    "sha256": "13c059364ea48c9b9cba597d4c979b9092814d65f5272bf3c36be6c55a357218"
+  },
+  {
+    "path": "Assets/Scripts/Editor.meta",
+    "bytes": 172,
+    "sha256": "3180ed852f8c203af135b8e8032d48d255541a910e620a7f55039dfe91df1de5"
+  },
+  {
+    "path": "Assets/Scripts/Environment/Environment.cs",
+    "bytes": 15905,
+    "sha256": "d2707cde72422f50b6f9b4082c71882235b404e70343876e6873ad76193ab137"
+  },
+  {
+    "path": "Assets/Scripts/Environment/Environment.cs.meta",
+    "bytes": 243,
+    "sha256": "928234ef0bb9b398db07f39c3093442c32585bedd6994b71a067c50804bd5282"
+  },
+  {
+    "path": "Assets/Scripts/Environment/EnvironmentUtility.cs",
+    "bytes": 3348,
+    "sha256": "6215571d28b489fb4d36e2457ca95c507ca420cd380c8084e9545b577698d4cf"
+  },
+  {
+    "path": "Assets/Scripts/Environment/EnvironmentUtility.cs.meta",
+    "bytes": 243,
+    "sha256": "726f6f22365ae6124fc84dcf68fd36473058321dda32645f3591787c6b8186b9"
+  },
+  {
+    "path": "Assets/Scripts/Environment/Map.cs",
+    "bytes": 10034,
+    "sha256": "2fb456bbdd038f6aa643f3feac29e9683f9f4be9a09eacc4762f3d8e54ba6981"
+  },
+  {
+    "path": "Assets/Scripts/Environment/Map.cs.meta",
+    "bytes": 243,
+    "sha256": "68163ab3260f92f2781ac10149e35039ef88944bc95ae12f71c83865bfea04de"
+  },
+  {
+    "path": "Assets/Scripts/Environment.meta",
+    "bytes": 172,
+    "sha256": "849922df1cd5e5c4dc0a59078df24f65aca528ef7a8d4b43df662048c5251005"
+  },
+  {
+    "path": "Assets/Scripts/Shaders/Animal.shader",
+    "bytes": 1017,
+    "sha256": "b4394f9cbf1650d38c22b24228fb62d8da8024b12da67b77f7de00ed8401a4ae"
+  },
+  {
+    "path": "Assets/Scripts/Shaders/Animal.shader.meta",
+    "bytes": 204,
+    "sha256": "497fc5fbb9566eb70f152e19e2a649bc812e95bcd48f7d9b47f37fe2fcdb8f8b"
+  },
+  {
+    "path": "Assets/Scripts/Shaders/Terrain.shader",
+    "bytes": 903,
+    "sha256": "2da2f7bb1c5687b03093da0e2d4f78b840cbee557b2c64c2bc0fdcf9e3d23bd9"
+  },
+  {
+    "path": "Assets/Scripts/Shaders/Terrain.shader.meta",
+    "bytes": 204,
+    "sha256": "8a6d060d2f0dfc1339c645c2c61bedc6687a434cb1550a9fcdd3275f8d8f1e02"
+  },
+  {
+    "path": "Assets/Scripts/Shaders.meta",
+    "bytes": 172,
+    "sha256": "e28e84de1b27cfd02662c3e1f5ad869030caf85f30e59d85c9d5e11c6a50170c"
+  },
+  {
+    "path": "Assets/Scripts/Terrain/Editor/TerrainGeneratorEditor.cs",
+    "bytes": 564,
+    "sha256": "2e6ac04c2c7bc7260307759d14126bb0907e781ae0d3f8bf4c884eb2b54b2357"
+  },
+  {
+    "path": "Assets/Scripts/Terrain/Editor/TerrainGeneratorEditor.cs.meta",
+    "bytes": 243,
+    "sha256": "ad15ee2fe4321715d484dd51b9be74cc8ecf613ff66421a184bc30ce56aef097"
+  },
+  {
+    "path": "Assets/Scripts/Terrain/Editor.meta",
+    "bytes": 172,
+    "sha256": "0484bc7feb49e2aa548926c7a1f0043728509d262b7c7159cbaa19684ce2b39b"
+  },
+  {
+    "path": "Assets/Scripts/Terrain/HeightmapGenerator.cs",
+    "bytes": 2257,
+    "sha256": "fada48f647d0c54a51aea0912284d9b880879dc04720ccef70b0f62c5592060e"
+  },
+  {
+    "path": "Assets/Scripts/Terrain/HeightmapGenerator.cs.meta",
+    "bytes": 243,
+    "sha256": "254a1fd8b9bad7ba459d60d3207d2aa749871a15582ba82d05ac2b237bae7874"
+  },
+  {
+    "path": "Assets/Scripts/Terrain/Noise.cs",
+    "bytes": 29106,
+    "sha256": "13e93ee5e42f00c46af6ad59591cbf6c6211f8703f4619ec509d5afec8b3877a"
+  },
+  {
+    "path": "Assets/Scripts/Terrain/Noise.cs.meta",
+    "bytes": 243,
+    "sha256": "96ac44551f89a91f9f8a11ea310c14aae698966c784b274a052a7a1886c38678"
+  },
+  {
+    "path": "Assets/Scripts/Terrain/NoiseSettings.cs",
+    "bytes": 342,
+    "sha256": "32782a0fc98a41b01a9707bbc0e529eb7d1fab1846c8545eda40b0e6230eb1dc"
+  },
+  {
+    "path": "Assets/Scripts/Terrain/NoiseSettings.cs.meta",
+    "bytes": 243,
+    "sha256": "0975a20bf7c924cfda6930930aaed5463c95a8956f0d6194ea87ff2ca6620cc3"
+  },
+  {
+    "path": "Assets/Scripts/Terrain/TerrainGenerator.cs",
+    "bytes": 9876,
+    "sha256": "458e4922e71d51f31c3a19a1d5fbf47961c77bbb57a11eb5b65ad543de322c07"
+  },
+  {
+    "path": "Assets/Scripts/Terrain/TerrainGenerator.cs.meta",
+    "bytes": 243,
+    "sha256": "85dd8f31629c3cb31dfe5e8e9a52c8bae3c6076eaa3922533979f55543993029"
+  },
+  {
+    "path": "Assets/Scripts/Terrain.meta",
+    "bytes": 172,
+    "sha256": "e0331915bdfc1336fb6a720eb6f461119e89337239ec6c3adb5b6a0a37af3606"
+  },
+  {
+    "path": "Assets/Scripts.meta",
+    "bytes": 172,
+    "sha256": "2cfd26d2e3385304973a56aaeccdc138ec334e75618662f459405dcbc1b47265"
+  },
+  {
+    "path": "BROWSER_COMPATIBILITY_NOTES.md",
+    "bytes": 282,
+    "sha256": "1184407a7648f44f1459e484e64b04d6ee5c564479ce05884852707644f46012"
+  },
+  {
+    "path": "Packages/manifest.json",
+    "bytes": 1900,
+    "sha256": "e195c8f41e01008bb398db34f9c75b49d9a1f6bd4fa680fab9e2d240970dbf60"
+  },
+  {
+    "path": "Packages/packages-lock.json",
+    "bytes": 10652,
+    "sha256": "38584ee686a0e888c04f76ab35b3850015308d69e093cb957b99dd7d1047e24c"
+  },
+  {
+    "path": "ProjectSettings/AudioManager.asset",
+    "bytes": 416,
+    "sha256": "f2ed914f70919b6434c647bd820850be731b408f0f0c31e3bf7f98c8cafb617f"
+  },
+  {
+    "path": "ProjectSettings/ClusterInputManager.asset",
+    "bytes": 114,
+    "sha256": "40e65dd214bf254955d2c8829ca8ce2130fd3510485560ce012e9a1ddd93e623"
+  },
+  {
+    "path": "ProjectSettings/DynamicsManager.asset",
+    "bytes": 1190,
+    "sha256": "80ba5565beefddabba07863f19983c62409753fb36bff400fe36cf9a7db94690"
+  },
+  {
+    "path": "ProjectSettings/EditorBuildSettings.asset",
+    "bytes": 160,
+    "sha256": "1942c088ddfeeef348fdf12390e2a2d6da51056e197458d67969d44e7b2cbbd3"
+  },
+  {
+    "path": "ProjectSettings/EditorSettings.asset",
+    "bytes": 789,
+    "sha256": "30ca3d503940fef2b070e82702f012048c7c6aa88dca5efa76ace9e29279f2f2"
+  },
+  {
+    "path": "ProjectSettings/GraphicsSettings.asset",
+    "bytes": 2152,
+    "sha256": "089adbbe7035c588cda7b61ef285e7622ded029bb134c4b6f7176f8b3b837481"
+  },
+  {
+    "path": "ProjectSettings/InputManager.asset",
+    "bytes": 5793,
+    "sha256": "1fb1c30f8a1615cf9a4220be6d18a33eccd3a09cc4cd0a3c7cd0a38a7c083134"
+  },
+  {
+    "path": "ProjectSettings/MemorySettings.asset",
+    "bytes": 1192,
+    "sha256": "1e8379a461b10ae09f3f696911088c16875d63e87ed5f2d95df9e1892703f9fd"
+  },
+  {
+    "path": "ProjectSettings/NavMeshAreas.asset",
+    "bytes": 1308,
+    "sha256": "80106cfa7e6181a1928b142c075f3e510d527441e3d79bc83590e4ac91e7cd66"
+  },
+  {
+    "path": "ProjectSettings/Packages/com.unity.services.core/Settings.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "ProjectSettings/Physics2DSettings.asset",
+    "bytes": 2028,
+    "sha256": "d57a0fe55659c33879e8b70bc01c5ea9cdf082069dab649905c6c5138531e6eb"
+  },
+  {
+    "path": "ProjectSettings/PresetManager.asset",
+    "bytes": 120,
+    "sha256": "1df37c2b99796bf71dcdc073b41faabd069d8650f3a5cc05803a6411d2937b3d"
+  },
+  {
+    "path": "ProjectSettings/ProjectSettings.asset",
+    "bytes": 21878,
+    "sha256": "a95f09f9af6703f9e48e6a6eadb4a572eb49fa068e0349aa690d5840bebf5579"
+  },
+  {
+    "path": "ProjectSettings/ProjectVersion.txt",
+    "bytes": 85,
+    "sha256": "b51164d22c4d2716ba8aee7f0b59d6b7dd0efa8552fd1db2a8c3b123fae3a1ec"
+  },
+  {
+    "path": "ProjectSettings/QualitySettings.asset",
+    "bytes": 1229,
+    "sha256": "26175dc46c91edc63d66fd445cb0843c7fed722d7befc5db930e8f68f98d4a33"
+  },
+  {
+    "path": "ProjectSettings/TagManager.asset",
+    "bytes": 378,
+    "sha256": "8e18b1c820e9c09e16bbd1f1b7842e9fb3b0158a0921b0964e0b8fa12c6e2c01"
+  },
+  {
+    "path": "ProjectSettings/TimeManager.asset",
+    "bytes": 202,
+    "sha256": "1a83e54adbbda7c9f4851103a0c6ab7f6448a3343d4ea5b7620452fa08416ecd"
+  },
+  {
+    "path": "ProjectSettings/UnityConnectSettings.asset",
+    "bytes": 943,
+    "sha256": "cfe8d22132c75585cb66459f8eb9bc0f534179c8c496bdaf9eb6516dc4f87277"
+  },
+  {
+    "path": "ProjectSettings/VFXManager.asset",
+    "bytes": 273,
+    "sha256": "3fe2a3148618003c192c0f76f395cfae385e92cdee8dec7ddc89120fac199671"
+  },
+  {
+    "path": "ProjectSettings/VersionControlSettings.asset",
+    "bytes": 188,
+    "sha256": "e7bda45bf7a394745fee1316e6c71fa676004d591ad1f3aa247fd3e4ceb86071"
+  },
+  {
+    "path": "ProjectSettings/XRSettings.asset",
+    "bytes": 158,
+    "sha256": "edd2beb4a2e388312b4b7da241aa51070434005d82c59363f1237dd2e567585f"
+  },
+  {
+    "path": "ecosystem-original.sln",
+    "bytes": 1414,
+    "sha256": "0508fc465d0ce98fb49ce639b7e3b7ae284aeb02b29d0dc7f5757c9e2bcd3994"
+  },
+  {
+    "path": "portfolio-scenes.txt",
+    "bytes": 28,
+    "sha256": "99a6b8b2e49c3d39af6660404f0a8c1824cd5f87747a98f989e7678c9f115088"
+  }
+]

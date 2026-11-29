@@ -4,7 +4,7 @@ Observe rabbits seek food, consume plants, and reproduce in a small three-dimens
 
 ## Build and run
 
-Serve the project with a static web server (for example, `python3 -m http.server 8000`) and open `index.html`.
+Open the project in Unity using the editor version in `ProjectSettings/ProjectVersion.txt`. Install the project packages, then use its scenes and Build Settings.
 
 ## Project files
 

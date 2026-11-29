@@ -1,0 +1,1 @@
+Added browser camera orbit/zoom controls and fitted the original generated terrain. Fixed stale spatial-map removal indices and disabled dead animal updates to prevent delayed destruction from causing invalid collection accesses. Original terrain and ecosystem simulation retained.
