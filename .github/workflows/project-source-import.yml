@@ -6,13 +6,13 @@ permissions:
 jobs:
   import:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: Populate actual project source
+      - name: Restore original Unity project
         env:
           GH_TOKEN: ${{ github.token }}
-          PROJECT_CONFIG: '{"id": "project-game-unity-ecosystem", "title": "Living Ecosystem", "description": "Observe rabbits seek food, consume plants, and reproduce in a small three-dimensional ecosystem.", "name": "Living-Ecosystem", "repository": "Ishmael366/Living-Ecosystem", "overview": "project-game-unity-ecosystem.html", "reuse": false, "urls": ["https://raw.githubusercontent.com/Ishmael366/DanPortfolio.github.io/main/game-unity-ecosystem-source.zip"]}'
+          PROJECT_CONFIG: '{"id": "project-game-unity-ecosystem", "title": "Living Ecosystem", "description": "Observe rabbits seek food, consume plants, and reproduce in a small three-dimensional ecosystem.", "name": "Living-Ecosystem", "repository": "Ishmael366/Living-Ecosystem", "overview": "project-game-unity-ecosystem.html", "reuse": false, "urls": ["https://github.com/Ishmael366/Unreal-FPS-Game/releases/download/unity-3d-source-batch/Unity-ecosystem-original-Source.zip"]}'
         run: |
           python3 - <<'PY'
           import os,json,urllib.request,urllib.parse,zipfile,tarfile,tempfile,shutil,subprocess,hashlib,re,concurrent.futures,time
